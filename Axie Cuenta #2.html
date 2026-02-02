@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para ti ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.3rem;
+        }
+
+        .heart {
+            font-size: 3rem;
+            animation: latido 1.2s infinite;
+            margin: 15px 0;
+        }
+
+        .firma {
+            margin-top: 20px;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .imagen {
+            margin-top: 15px;
+        }
+
+        .imagen img {
+            width: 120px;
+        }
+
+        @keyframes latido {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Te amo</h1>
+        <p>Gracias por existir y hacer mis días más felices 💕</p>
+        <div class="heart">❤️</div>
+        <div class="firma">FxA</div>
+
+        <!-- Imagen abajo de la firma -->
+        <div class="imagen">
+            <img src="bufren.png" alt="imagen bonita">
+        </div>
+    </div>
+</body>
+</html>
